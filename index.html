@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>AA x Shop</title>
+
+<style>
+
+body{
+  margin:0;
+  font-family:sans-serif;
+  background:#0b0b12;
+  color:white;
+}
+
+/* ===== แถบบน ===== */
+.topbar{
+  background: linear-gradient(90deg,#ff7a00,#ff2a00);
+  padding:12px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+
+.logo{
+  font-weight:bold;
+  font-size:22px;
+}
+
+.search{
+  display:flex;
+}
+
+.search input{
+  padding:8px;
+  border:none;
+  border-radius:8px 0 0 8px;
+  width:160px;
+}
+
+.search button{
+  background:#ff2a00;
+  color:white;
+  border:none;
+  padding:8px 14px;
+  border-radius:0 8px 8px 0;
+  cursor:pointer;
+}
+
+.menu a{
+  color:white;
+  text-decoration:none;
+  margin-left:15px;
+  font-weight:bold;
+}
+
+/* ===== หมวดหมู่สินค้า ===== */
+.section{
+  padding:20px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:15px;
+}
+
+.card{
+  background:#171726;
+  padding:20px;
+  border-radius:12px;
+  text-align:center;
+  font-size:18px;
+  font-weight:bold;
+}
+
+/* ===== กล่องส่งสลิป ===== */
+.box{
+  background:#171726;
+  margin:20px;
+  padding:20px;
+  border-radius:12px;
+}
+
+input, button{
+  width:100%;
+  padding:12px;
+  margin-top:10px;
+  border-radius:8px;
+  border:none;
+  font-size:16px;
+}
+
+button{
+  background:#ff7a00;
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+/* มือถือ */
+@media(max-width:600px){
+  .topbar{
+    flex-direction:column;
+    gap:10px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ===== แถบบน ===== -->
+<div class="topbar">
+
+  <div class="logo">AA x SHOP</div>
+
+  <div class="search">
+    <input type="text" placeholder="ค้นหาสินค้า">
+    <button>ค้นหา</button>
+  </div>
+
+  <div class="menu">
+    <a href="#">หมวดหมู่</a>
+    <a href="#">เข้าสู่ระบบ</a>
+    <a href="#">สมัครสมาชิก</a>
+  </div>
+
+</div>
+
+<!-- ===== หมวดหมู่สินค้า ===== -->
+<div class="section">
+
+  <h2>หมวดหมู่สินค้า</h2>
+
+ <div class="grid">
+
+  <a href="id.html" style="text-decoration:none;">
+    <div class="card">🟧 ID BLOCK SPIN</div>
+  </a>
+
+  <a href="item.html" style="text-decoration:none;">
+    <div class="card">🟧 ITEM BLOCK SPIN</div>
+  </a>
+
+</div>
+
+</body>
+</html>
